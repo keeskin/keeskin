@@ -1,4 +1,4 @@
-# Ahmet Keskin
+# Keskin
 
 Building software, automation tools, and creator-focused platforms.
 
@@ -44,12 +44,6 @@ Active Development
 
 ---
 
-## Goals
-
-- Build CreatorOS into a production-ready platform
-- Reach 100+ Discord communities
-- Expand creator automation features
-- Continue improving backend development skills
 
 ---
 
