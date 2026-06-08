@@ -49,5 +49,5 @@ Active Development
 
 ## Contact
 
-Discord: CreatorOS Community
-GitHub: @KullaniciAdin
+Discord: @keeskin
+GitHub: @keeskin
