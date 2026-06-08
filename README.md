@@ -1,16 +1,59 @@
-## Hi there 👋
+# Ahmet Keskin
 
-<!--
-**keeskin/keeskin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building software, automation tools, and creator-focused platforms.
 
-Here are some ideas to get you started:
+Currently developing **CreatorOS**, a Discord platform designed to help content creators manage communities, automate notifications, and grow their audience.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Current Focus
+
+🚀 CreatorOS
+
+Features currently in development:
+
+- YouTube RSS Notifications
+- Community Management Tools
+- Creator Analytics
+- Twitch Integrations
+- Automation Systems
+
+---
+
+## Tech Stack
+
+```txt
+JavaScript
+Node.js
+Discord.js
+Git
+GitHub
+VS Code
+```
+
+---
+
+## Projects
+
+### CreatorOS
+
+A creator-focused Discord platform built to simplify community management and content distribution.
+
+Status:
+Active Development
+
+---
+
+## Goals
+
+- Build CreatorOS into a production-ready platform
+- Reach 100+ Discord communities
+- Expand creator automation features
+- Continue improving backend development skills
+
+---
+
+## Contact
+
+Discord: CreatorOS Community
+GitHub: @KullaniciAdin
